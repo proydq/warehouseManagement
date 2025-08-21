@@ -1,0 +1,19 @@
+[plugin:vite:css] [sass] ENOENT: no such file or directory, open 'D:\Warehouse management system\frontend\src\styles\variables.scss'
+  ╷
+2 │ @import '@/styles/variables.scss';
+  │         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  ╵
+  src\views\outbound\OutboundList.vue 2:9  root stylesheet
+D:/Warehouse management system/frontend/src/views/outbound/OutboundList.vue:588:9
+    at Object.wrapException (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:2302:47)
+    at NodeImporter._handleImportResult$4 (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:107331:17)
+    at D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:107268:50
+    at _wrapJsFunctionForAsync_closure.$protected (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:4921:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:38028:12)
+    at _awaitOnObject_closure.call$1 (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:38016:32)
+    at Object._rootRunUnary (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:5339:18)
+    at StaticClosure.<anonymous> (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:124748:16)
+    at _CustomZone.runUnary$2$2 (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:39460:39)
+    at _Future__propagateToListeners_handleValueCallback.call$0 (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:38518:51
+Click outside, press Esc key, or fix the code to dismiss.
+You can also disable this overlay by setting server.hmr.overlay to false in vite.config.ts.

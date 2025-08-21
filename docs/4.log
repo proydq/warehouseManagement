@@ -1,0 +1,19 @@
+[plugin:vite:css] [sass] Undefined variable.
+    ╷
+141 │         color: $text-disabled;
+    │                ^^^^^^^^^^^^^^
+    ╵
+  src\views\outbound\ShippingConfirmation.vue 141:16  root stylesheet
+D:/Warehouse management system/frontend/src/views/outbound/ShippingConfirmation.vue:861:16
+    at Object.wrapException (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:2302:47)
+    at D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:88859:23
+    at _wrapJsFunctionForAsync_closure.$protected (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:4921:15)
+    at _wrapJsFunctionForAsync_closure.call$2 (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:38028:12)
+    at Object._asyncStartSync (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:4885:20)
+    at _EvaluateVisitor2.visitVariableExpression$body$_EvaluateVisitor0 (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:88865:16)
+    at _EvaluateVisitor2.visitVariableExpression$1 (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:88839:19)
+    at VariableExpression0.accept$1$1 (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:124423:22)
+    at VariableExpression0.accept$1 (D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:124426:19)
+    at D:\Warehouse management system\frontend\node_modules\sass\sass.dart.js:86923:41
+Click outside, press Esc key, or fix the code to dismiss.
+You can also disable this overlay by setting server.hmr.overlay to false in vite.config.ts.

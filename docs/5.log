@@ -1,0 +1,1079 @@
+client:495 [vite] connecting...
+main.ts:20 Invalid prop: validation failed for prop "status". Expected one of ["", "success", "exception", "warning"], got value "primary". null at <ElProgress>
+at <TableTdWrapper>
+at <ElTableBody>
+at <ElScrollbar>
+at <ElTable>
+at <ElCard>
+at <StockTakingPlan>
+at <KeepAlive>
+at <RouterView>
+at <ElMain>
+at <ElContainer>
+at <MainLayout>
+at <RouterView>
+at <App> (14) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+instance.appContext.config.warnHandler @ chunk-IM6ZORWR.js?v=9eda144c:36950
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+warn$1 @ chunk-KJDIXYYC.js?v=9eda144c:2399
+_validator @ chunk-IM6ZORWR.js?v=9eda144c:9720
+validateProp @ chunk-KJDIXYYC.js?v=9eda144c:5778
+validateProps @ chunk-KJDIXYYC.js?v=9eda144c:5746
+initProps @ chunk-KJDIXYYC.js?v=9eda144c:5436
+setupComponent @ chunk-KJDIXYYC.js?v=9eda144c:9005
+mountComponent @ chunk-KJDIXYYC.js?v=9eda144c:6503
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6469
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6615
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+setupRenderEffect @ chunk-KJDIXYYC.js?v=9eda144c:6743
+mountComponent @ chunk-KJDIXYYC.js?v=9eda144c:6517
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6469
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:7022
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+patchElement @ chunk-KJDIXYYC.js?v=9eda144c:6270
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6116
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+runIfDirty @ chunk-KJDIXYYC.js?v=9eda144c:1835
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2706
+Promise.then（异步）
+queueFlush @ chunk-KJDIXYYC.js?v=9eda144c:2621
+queueJob @ chunk-KJDIXYYC.js?v=9eda144c:2616
+effect2.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:6737
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1825
+endBatch @ chunk-KJDIXYYC.js?v=9eda144c:660
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:936
+set @ chunk-KJDIXYYC.js?v=9eda144c:2143
+fn @ chunk-IM6ZORWR.js?v=9eda144c:13621
+forceUpdate @ chunk-IM6ZORWR.js?v=9eda144c:13375
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13381
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13380
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13329
+Promise.then（异步）
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13328
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13327
+setOptions @ chunk-IM6ZORWR.js?v=9eda144c:13361
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13387
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13670
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+callWithAsyncErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2514
+baseWatchOptions.call @ chunk-KJDIXYYC.js?v=9eda144c:7498
+job @ chunk-KJDIXYYC.js?v=9eda144c:1550
+flushPreFlushCbs @ chunk-KJDIXYYC.js?v=9eda144c:2655
+updateComponentPreRender @ chunk-KJDIXYYC.js?v=9eda144c:6753
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6672
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchBlockChildren @ chunk-KJDIXYYC.js?v=9eda144c:6339
+process @ chunk-KJDIXYYC.js?v=9eda144c:9754
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5995
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchBlockChildren @ chunk-KJDIXYYC.js?v=9eda144c:6339
+patchElement @ chunk-KJDIXYYC.js?v=9eda144c:6257
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6116
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+runIfDirty @ chunk-KJDIXYYC.js?v=9eda144c:1835
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2706
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2728
+Promise.then（异步）
+queueFlush @ chunk-KJDIXYYC.js?v=9eda144c:2621
+queuePostFlushCb @ chunk-KJDIXYYC.js?v=9eda144c:2635
+queueEffectWithSuspense @ chunk-KJDIXYYC.js?v=9eda144c:8527
+baseWatchOptions.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:7502
+effect2.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:1566
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1825
+endBatch @ chunk-KJDIXYYC.js?v=9eda144c:660
+notify @ chunk-KJDIXYYC.js?v=9eda144c:1942
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1916
+set value @ chunk-KJDIXYYC.js?v=9eda144c:2249
+finalizeNavigation @ vue-router.js?v=9eda144c:2523
+（匿名） @ vue-router.js?v=9eda144c:2433
+Promise.then（异步）
+pushWithRedirect @ vue-router.js?v=9eda144c:2401
+push @ vue-router.js?v=9eda144c:2327
+install @ vue-router.js?v=9eda144c:2682
+use @ chunk-KJDIXYYC.js?v=9eda144c:5247
+（匿名） @ main.ts:20
+显示另外 147 个框架
+收起
+main.ts:20 Invalid prop: custom validator check failed for prop "status". null at <ElProgress>
+at <TableTdWrapper>
+at <ElTableBody>
+at <ElScrollbar>
+at <ElTable>
+at <ElCard>
+at <StockTakingPlan>
+at <KeepAlive>
+at <RouterView>
+at <ElMain>
+at <ElContainer>
+at <MainLayout>
+at <RouterView>
+at <App> (14) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+instance.appContext.config.warnHandler @ chunk-IM6ZORWR.js?v=9eda144c:36950
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+warn$1 @ chunk-KJDIXYYC.js?v=9eda144c:2399
+validateProp @ chunk-KJDIXYYC.js?v=9eda144c:5779
+validateProps @ chunk-KJDIXYYC.js?v=9eda144c:5746
+initProps @ chunk-KJDIXYYC.js?v=9eda144c:5436
+setupComponent @ chunk-KJDIXYYC.js?v=9eda144c:9005
+mountComponent @ chunk-KJDIXYYC.js?v=9eda144c:6503
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6469
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6615
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+setupRenderEffect @ chunk-KJDIXYYC.js?v=9eda144c:6743
+mountComponent @ chunk-KJDIXYYC.js?v=9eda144c:6517
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6469
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:7022
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+patchElement @ chunk-KJDIXYYC.js?v=9eda144c:6270
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6116
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+runIfDirty @ chunk-KJDIXYYC.js?v=9eda144c:1835
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2706
+Promise.then（异步）
+queueFlush @ chunk-KJDIXYYC.js?v=9eda144c:2621
+queueJob @ chunk-KJDIXYYC.js?v=9eda144c:2616
+effect2.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:6737
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1825
+endBatch @ chunk-KJDIXYYC.js?v=9eda144c:660
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:936
+set @ chunk-KJDIXYYC.js?v=9eda144c:2143
+fn @ chunk-IM6ZORWR.js?v=9eda144c:13621
+forceUpdate @ chunk-IM6ZORWR.js?v=9eda144c:13375
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13381
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13380
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13329
+Promise.then（异步）
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13328
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13327
+setOptions @ chunk-IM6ZORWR.js?v=9eda144c:13361
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13387
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13670
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+callWithAsyncErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2514
+baseWatchOptions.call @ chunk-KJDIXYYC.js?v=9eda144c:7498
+job @ chunk-KJDIXYYC.js?v=9eda144c:1550
+flushPreFlushCbs @ chunk-KJDIXYYC.js?v=9eda144c:2655
+updateComponentPreRender @ chunk-KJDIXYYC.js?v=9eda144c:6753
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6672
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchBlockChildren @ chunk-KJDIXYYC.js?v=9eda144c:6339
+process @ chunk-KJDIXYYC.js?v=9eda144c:9754
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5995
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchBlockChildren @ chunk-KJDIXYYC.js?v=9eda144c:6339
+patchElement @ chunk-KJDIXYYC.js?v=9eda144c:6257
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6116
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+runIfDirty @ chunk-KJDIXYYC.js?v=9eda144c:1835
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2706
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2728
+Promise.then（异步）
+queueFlush @ chunk-KJDIXYYC.js?v=9eda144c:2621
+queuePostFlushCb @ chunk-KJDIXYYC.js?v=9eda144c:2635
+queueEffectWithSuspense @ chunk-KJDIXYYC.js?v=9eda144c:8527
+baseWatchOptions.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:7502
+effect2.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:1566
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1825
+endBatch @ chunk-KJDIXYYC.js?v=9eda144c:660
+notify @ chunk-KJDIXYYC.js?v=9eda144c:1942
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1916
+set value @ chunk-KJDIXYYC.js?v=9eda144c:2249
+finalizeNavigation @ vue-router.js?v=9eda144c:2523
+（匿名） @ vue-router.js?v=9eda144c:2433
+Promise.then（异步）
+pushWithRedirect @ vue-router.js?v=9eda144c:2401
+push @ vue-router.js?v=9eda144c:2327
+install @ vue-router.js?v=9eda144c:2682
+use @ chunk-KJDIXYYC.js?v=9eda144c:5247
+（匿名） @ main.ts:20
+显示另外 146 个框架
+收起
+main.ts:20 Invalid prop: validation failed for prop "status". Expected one of ["", "success", "exception", "warning"], got value "primary". null at <ElProgress>
+at <TableTdWrapper>
+at <ElTableBody>
+at <ElScrollbar>
+at <ElTable>
+at <ElCard>
+at <StockTakingPlan>
+at <KeepAlive>
+at <RouterView>
+at <ElMain>
+at <ElContainer>
+at <MainLayout>
+at <RouterView>
+at <App> (14) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+instance.appContext.config.warnHandler @ chunk-IM6ZORWR.js?v=9eda144c:36950
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+warn$1 @ chunk-KJDIXYYC.js?v=9eda144c:2399
+_validator @ chunk-IM6ZORWR.js?v=9eda144c:9720
+validateProp @ chunk-KJDIXYYC.js?v=9eda144c:5778
+validateProps @ chunk-KJDIXYYC.js?v=9eda144c:5746
+initProps @ chunk-KJDIXYYC.js?v=9eda144c:5436
+setupComponent @ chunk-KJDIXYYC.js?v=9eda144c:9005
+mountComponent @ chunk-KJDIXYYC.js?v=9eda144c:6503
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6469
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6615
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+setupRenderEffect @ chunk-KJDIXYYC.js?v=9eda144c:6743
+mountComponent @ chunk-KJDIXYYC.js?v=9eda144c:6517
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6469
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:7022
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+patchElement @ chunk-KJDIXYYC.js?v=9eda144c:6270
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6116
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+runIfDirty @ chunk-KJDIXYYC.js?v=9eda144c:1835
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2706
+Promise.then（异步）
+queueFlush @ chunk-KJDIXYYC.js?v=9eda144c:2621
+queueJob @ chunk-KJDIXYYC.js?v=9eda144c:2616
+effect2.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:6737
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1825
+endBatch @ chunk-KJDIXYYC.js?v=9eda144c:660
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:936
+set @ chunk-KJDIXYYC.js?v=9eda144c:2143
+fn @ chunk-IM6ZORWR.js?v=9eda144c:13621
+forceUpdate @ chunk-IM6ZORWR.js?v=9eda144c:13375
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13381
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13380
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13329
+Promise.then（异步）
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13328
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13327
+setOptions @ chunk-IM6ZORWR.js?v=9eda144c:13361
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13387
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13670
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+callWithAsyncErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2514
+baseWatchOptions.call @ chunk-KJDIXYYC.js?v=9eda144c:7498
+job @ chunk-KJDIXYYC.js?v=9eda144c:1550
+flushPreFlushCbs @ chunk-KJDIXYYC.js?v=9eda144c:2655
+updateComponentPreRender @ chunk-KJDIXYYC.js?v=9eda144c:6753
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6672
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchBlockChildren @ chunk-KJDIXYYC.js?v=9eda144c:6339
+process @ chunk-KJDIXYYC.js?v=9eda144c:9754
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5995
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchBlockChildren @ chunk-KJDIXYYC.js?v=9eda144c:6339
+patchElement @ chunk-KJDIXYYC.js?v=9eda144c:6257
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6116
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+runIfDirty @ chunk-KJDIXYYC.js?v=9eda144c:1835
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2706
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2728
+Promise.then（异步）
+queueFlush @ chunk-KJDIXYYC.js?v=9eda144c:2621
+queuePostFlushCb @ chunk-KJDIXYYC.js?v=9eda144c:2635
+queueEffectWithSuspense @ chunk-KJDIXYYC.js?v=9eda144c:8527
+baseWatchOptions.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:7502
+effect2.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:1566
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1825
+endBatch @ chunk-KJDIXYYC.js?v=9eda144c:660
+notify @ chunk-KJDIXYYC.js?v=9eda144c:1942
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1916
+set value @ chunk-KJDIXYYC.js?v=9eda144c:2249
+finalizeNavigation @ vue-router.js?v=9eda144c:2523
+（匿名） @ vue-router.js?v=9eda144c:2433
+Promise.then（异步）
+pushWithRedirect @ vue-router.js?v=9eda144c:2401
+push @ vue-router.js?v=9eda144c:2327
+install @ vue-router.js?v=9eda144c:2682
+use @ chunk-KJDIXYYC.js?v=9eda144c:5247
+（匿名） @ main.ts:20
+显示另外 147 个框架
+收起
+main.ts:20 Invalid prop: custom validator check failed for prop "status". null at <ElProgress>
+at <TableTdWrapper>
+at <ElTableBody>
+at <ElScrollbar>
+at <ElTable>
+at <ElCard>
+at <StockTakingPlan>
+at <KeepAlive>
+at <RouterView>
+at <ElMain>
+at <ElContainer>
+at <MainLayout>
+at <RouterView>
+at <App> (14) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+instance.appContext.config.warnHandler @ chunk-IM6ZORWR.js?v=9eda144c:36950
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+warn$1 @ chunk-KJDIXYYC.js?v=9eda144c:2399
+validateProp @ chunk-KJDIXYYC.js?v=9eda144c:5779
+validateProps @ chunk-KJDIXYYC.js?v=9eda144c:5746
+initProps @ chunk-KJDIXYYC.js?v=9eda144c:5436
+setupComponent @ chunk-KJDIXYYC.js?v=9eda144c:9005
+mountComponent @ chunk-KJDIXYYC.js?v=9eda144c:6503
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6469
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6615
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+setupRenderEffect @ chunk-KJDIXYYC.js?v=9eda144c:6743
+mountComponent @ chunk-KJDIXYYC.js?v=9eda144c:6517
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6469
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:7022
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+patchElement @ chunk-KJDIXYYC.js?v=9eda144c:6270
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6116
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+runIfDirty @ chunk-KJDIXYYC.js?v=9eda144c:1835
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2706
+Promise.then（异步）
+queueFlush @ chunk-KJDIXYYC.js?v=9eda144c:2621
+queueJob @ chunk-KJDIXYYC.js?v=9eda144c:2616
+effect2.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:6737
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1825
+endBatch @ chunk-KJDIXYYC.js?v=9eda144c:660
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:936
+set @ chunk-KJDIXYYC.js?v=9eda144c:2143
+fn @ chunk-IM6ZORWR.js?v=9eda144c:13621
+forceUpdate @ chunk-IM6ZORWR.js?v=9eda144c:13375
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13381
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13380
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13329
+Promise.then（异步）
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13328
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13327
+setOptions @ chunk-IM6ZORWR.js?v=9eda144c:13361
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13387
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13670
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+callWithAsyncErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2514
+baseWatchOptions.call @ chunk-KJDIXYYC.js?v=9eda144c:7498
+job @ chunk-KJDIXYYC.js?v=9eda144c:1550
+flushPreFlushCbs @ chunk-KJDIXYYC.js?v=9eda144c:2655
+updateComponentPreRender @ chunk-KJDIXYYC.js?v=9eda144c:6753
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6672
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchBlockChildren @ chunk-KJDIXYYC.js?v=9eda144c:6339
+process @ chunk-KJDIXYYC.js?v=9eda144c:9754
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5995
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchBlockChildren @ chunk-KJDIXYYC.js?v=9eda144c:6339
+patchElement @ chunk-KJDIXYYC.js?v=9eda144c:6257
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6116
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+runIfDirty @ chunk-KJDIXYYC.js?v=9eda144c:1835
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2706
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2728
+Promise.then（异步）
+queueFlush @ chunk-KJDIXYYC.js?v=9eda144c:2621
+queuePostFlushCb @ chunk-KJDIXYYC.js?v=9eda144c:2635
+queueEffectWithSuspense @ chunk-KJDIXYYC.js?v=9eda144c:8527
+baseWatchOptions.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:7502
+effect2.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:1566
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1825
+endBatch @ chunk-KJDIXYYC.js?v=9eda144c:660
+notify @ chunk-KJDIXYYC.js?v=9eda144c:1942
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1916
+set value @ chunk-KJDIXYYC.js?v=9eda144c:2249
+finalizeNavigation @ vue-router.js?v=9eda144c:2523
+（匿名） @ vue-router.js?v=9eda144c:2433
+Promise.then（异步）
+pushWithRedirect @ vue-router.js?v=9eda144c:2401
+push @ vue-router.js?v=9eda144c:2327
+install @ vue-router.js?v=9eda144c:2682
+use @ chunk-KJDIXYYC.js?v=9eda144c:5247
+（匿名） @ main.ts:20
+显示另外 146 个框架
+收起
+main.ts:20 Invalid prop: validation failed for prop "status". Expected one of ["", "success", "exception", "warning"], got value "primary". null at <ElProgress>
+at <TableTdWrapper>
+at <ElTableBody>
+at <ElScrollbar>
+at <ElTable>
+at <ElCard>
+at <StockTakingPlan>
+at <KeepAlive>
+at <RouterView>
+at <ElMain>
+at <ElContainer>
+at <MainLayout>
+at <RouterView>
+at <App> (14) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+instance.appContext.config.warnHandler @ chunk-IM6ZORWR.js?v=9eda144c:36950
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+warn$1 @ chunk-KJDIXYYC.js?v=9eda144c:2399
+_validator @ chunk-IM6ZORWR.js?v=9eda144c:9720
+validateProp @ chunk-KJDIXYYC.js?v=9eda144c:5778
+validateProps @ chunk-KJDIXYYC.js?v=9eda144c:5746
+initProps @ chunk-KJDIXYYC.js?v=9eda144c:5436
+setupComponent @ chunk-KJDIXYYC.js?v=9eda144c:9005
+mountComponent @ chunk-KJDIXYYC.js?v=9eda144c:6503
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6469
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6615
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+setupRenderEffect @ chunk-KJDIXYYC.js?v=9eda144c:6743
+mountComponent @ chunk-KJDIXYYC.js?v=9eda144c:6517
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6469
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:7022
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+patchElement @ chunk-KJDIXYYC.js?v=9eda144c:6270
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6116
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+runIfDirty @ chunk-KJDIXYYC.js?v=9eda144c:1835
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2706
+Promise.then（异步）
+queueFlush @ chunk-KJDIXYYC.js?v=9eda144c:2621
+queueJob @ chunk-KJDIXYYC.js?v=9eda144c:2616
+effect2.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:6737
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1825
+endBatch @ chunk-KJDIXYYC.js?v=9eda144c:660
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:936
+set @ chunk-KJDIXYYC.js?v=9eda144c:2143
+fn @ chunk-IM6ZORWR.js?v=9eda144c:13621
+forceUpdate @ chunk-IM6ZORWR.js?v=9eda144c:13375
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13381
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13380
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13329
+Promise.then（异步）
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13328
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13327
+setOptions @ chunk-IM6ZORWR.js?v=9eda144c:13361
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13387
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13670
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+callWithAsyncErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2514
+baseWatchOptions.call @ chunk-KJDIXYYC.js?v=9eda144c:7498
+job @ chunk-KJDIXYYC.js?v=9eda144c:1550
+flushPreFlushCbs @ chunk-KJDIXYYC.js?v=9eda144c:2655
+updateComponentPreRender @ chunk-KJDIXYYC.js?v=9eda144c:6753
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6672
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchBlockChildren @ chunk-KJDIXYYC.js?v=9eda144c:6339
+process @ chunk-KJDIXYYC.js?v=9eda144c:9754
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5995
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchBlockChildren @ chunk-KJDIXYYC.js?v=9eda144c:6339
+patchElement @ chunk-KJDIXYYC.js?v=9eda144c:6257
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6116
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+runIfDirty @ chunk-KJDIXYYC.js?v=9eda144c:1835
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2706
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2728
+Promise.then（异步）
+queueFlush @ chunk-KJDIXYYC.js?v=9eda144c:2621
+queuePostFlushCb @ chunk-KJDIXYYC.js?v=9eda144c:2635
+queueEffectWithSuspense @ chunk-KJDIXYYC.js?v=9eda144c:8527
+baseWatchOptions.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:7502
+effect2.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:1566
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1825
+endBatch @ chunk-KJDIXYYC.js?v=9eda144c:660
+notify @ chunk-KJDIXYYC.js?v=9eda144c:1942
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1916
+set value @ chunk-KJDIXYYC.js?v=9eda144c:2249
+finalizeNavigation @ vue-router.js?v=9eda144c:2523
+（匿名） @ vue-router.js?v=9eda144c:2433
+Promise.then（异步）
+pushWithRedirect @ vue-router.js?v=9eda144c:2401
+push @ vue-router.js?v=9eda144c:2327
+install @ vue-router.js?v=9eda144c:2682
+use @ chunk-KJDIXYYC.js?v=9eda144c:5247
+（匿名） @ main.ts:20
+显示另外 147 个框架
+收起
+main.ts:20 Invalid prop: custom validator check failed for prop "status". null at <ElProgress>
+at <TableTdWrapper>
+at <ElTableBody>
+at <ElScrollbar>
+at <ElTable>
+at <ElCard>
+at <StockTakingPlan>
+at <KeepAlive>
+at <RouterView>
+at <ElMain>
+at <ElContainer>
+at <MainLayout>
+at <RouterView>
+at <App> (14) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+instance.appContext.config.warnHandler @ chunk-IM6ZORWR.js?v=9eda144c:36950
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+warn$1 @ chunk-KJDIXYYC.js?v=9eda144c:2399
+validateProp @ chunk-KJDIXYYC.js?v=9eda144c:5779
+validateProps @ chunk-KJDIXYYC.js?v=9eda144c:5746
+initProps @ chunk-KJDIXYYC.js?v=9eda144c:5436
+setupComponent @ chunk-KJDIXYYC.js?v=9eda144c:9005
+mountComponent @ chunk-KJDIXYYC.js?v=9eda144c:6503
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6469
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6615
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+setupRenderEffect @ chunk-KJDIXYYC.js?v=9eda144c:6743
+mountComponent @ chunk-KJDIXYYC.js?v=9eda144c:6517
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6469
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+mountElement @ chunk-KJDIXYYC.js?v=9eda144c:6140
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6105
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+mountChildren @ chunk-KJDIXYYC.js?v=9eda144c:6217
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6399
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:7022
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+patchElement @ chunk-KJDIXYYC.js?v=9eda144c:6270
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6116
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+runIfDirty @ chunk-KJDIXYYC.js?v=9eda144c:1835
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2706
+Promise.then（异步）
+queueFlush @ chunk-KJDIXYYC.js?v=9eda144c:2621
+queueJob @ chunk-KJDIXYYC.js?v=9eda144c:2616
+effect2.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:6737
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1825
+endBatch @ chunk-KJDIXYYC.js?v=9eda144c:660
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:936
+set @ chunk-KJDIXYYC.js?v=9eda144c:2143
+fn @ chunk-IM6ZORWR.js?v=9eda144c:13621
+forceUpdate @ chunk-IM6ZORWR.js?v=9eda144c:13375
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13381
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13380
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13329
+Promise.then（异步）
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13328
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13327
+setOptions @ chunk-IM6ZORWR.js?v=9eda144c:13361
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13387
+（匿名） @ chunk-IM6ZORWR.js?v=9eda144c:13670
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+callWithAsyncErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2514
+baseWatchOptions.call @ chunk-KJDIXYYC.js?v=9eda144c:7498
+job @ chunk-KJDIXYYC.js?v=9eda144c:1550
+flushPreFlushCbs @ chunk-KJDIXYYC.js?v=9eda144c:2655
+updateComponentPreRender @ chunk-KJDIXYYC.js?v=9eda144c:6753
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6672
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+patchBlockChildren @ chunk-KJDIXYYC.js?v=9eda144c:6339
+process @ chunk-KJDIXYYC.js?v=9eda144c:9754
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5995
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchKeyedChildren @ chunk-KJDIXYYC.js?v=9eda144c:6886
+patchChildren @ chunk-KJDIXYYC.js?v=9eda144c:6800
+processFragment @ chunk-KJDIXYYC.js?v=9eda144c:6443
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5957
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+updateComponent @ chunk-KJDIXYYC.js?v=9eda144c:6546
+processComponent @ chunk-KJDIXYYC.js?v=9eda144c:6480
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5983
+patchBlockChildren @ chunk-KJDIXYYC.js?v=9eda144c:6339
+patchElement @ chunk-KJDIXYYC.js?v=9eda144c:6257
+processElement @ chunk-KJDIXYYC.js?v=9eda144c:6116
+patch @ chunk-KJDIXYYC.js?v=9eda144c:5971
+componentUpdateFn @ chunk-KJDIXYYC.js?v=9eda144c:6695
+run @ chunk-KJDIXYYC.js?v=9eda144c:1797
+runIfDirty @ chunk-KJDIXYYC.js?v=9eda144c:1835
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2706
+flushJobs @ chunk-KJDIXYYC.js?v=9eda144c:2728
+Promise.then（异步）
+queueFlush @ chunk-KJDIXYYC.js?v=9eda144c:2621
+queuePostFlushCb @ chunk-KJDIXYYC.js?v=9eda144c:2635
+queueEffectWithSuspense @ chunk-KJDIXYYC.js?v=9eda144c:8527
+baseWatchOptions.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:7502
+effect2.scheduler @ chunk-KJDIXYYC.js?v=9eda144c:1566
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1825
+endBatch @ chunk-KJDIXYYC.js?v=9eda144c:660
+notify @ chunk-KJDIXYYC.js?v=9eda144c:1942
+trigger @ chunk-KJDIXYYC.js?v=9eda144c:1916
+set value @ chunk-KJDIXYYC.js?v=9eda144c:2249
+finalizeNavigation @ vue-router.js?v=9eda144c:2523
+（匿名） @ vue-router.js?v=9eda144c:2433
+Promise.then（异步）
+pushWithRedirect @ vue-router.js?v=9eda144c:2401
+push @ vue-router.js?v=9eda144c:2327
+install @ vue-router.js?v=9eda144c:2682
+use @ chunk-KJDIXYYC.js?v=9eda144c:5247
+（匿名） @ main.ts:20
+显示另外 146 个框架
+收起
+client:618 [vite] connected.
+vue-router.js?v=9eda144c:50 [Vue Router warn]: uncaught error during route navigation:
+warn @ vue-router.js?v=9eda144c:50
+triggerError @ vue-router.js?v=9eda144c:2617
+（匿名） @ vue-router.js?v=9eda144c:2400
+Promise.catch（异步）
+pushWithRedirect @ vue-router.js?v=9eda144c:2391
+push @ vue-router.js?v=9eda144c:2327
+handleMenuItemClick @ chunk-IM6ZORWR.js?v=9eda144c:35293
+handleClick @ chunk-IM6ZORWR.js?v=9eda144c:35539
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+callWithAsyncErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2514
+invoker @ chunk-KJDIXYYC.js?v=9eda144c:11573
+显示另外 10 个框架
+收起
+vue-router.js?v=9eda144c:2619 SyntaxError: The requested module '/node_modules/.vite/deps/@element-plus_icons-vue.js?v=9eda144c' does not provide an export named 'BarcodeScanner' (at StockTakingExecution.vue:441:3)
+triggerError @ vue-router.js?v=9eda144c:2619
+（匿名） @ vue-router.js?v=9eda144c:2400
+Promise.catch（异步）
+pushWithRedirect @ vue-router.js?v=9eda144c:2391
+push @ vue-router.js?v=9eda144c:2327
+handleMenuItemClick @ chunk-IM6ZORWR.js?v=9eda144c:35293
+handleClick @ chunk-IM6ZORWR.js?v=9eda144c:35539
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+callWithAsyncErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2514
+invoker @ chunk-KJDIXYYC.js?v=9eda144c:11573
+显示另外 9 个框架
+收起
+StockTakingExecution.vue:441 Uncaught (in promise) SyntaxError: The requested module '/node_modules/.vite/deps/@element-plus_icons-vue.js?v=9eda144c' does not provide an export named 'BarcodeScanner' (at StockTakingExecution.vue:441:3)
+Promise.then（异步）
+handleMenuItemClick @ chunk-IM6ZORWR.js?v=9eda144c:35293
+handleClick @ chunk-IM6ZORWR.js?v=9eda144c:35539
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+callWithAsyncErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2514
+invoker @ chunk-KJDIXYYC.js?v=9eda144c:11573
+显示另外 5 个框架
+收起
+vue-router.js?v=9eda144c:50 [Vue Router warn]: uncaught error during route navigation:
+warn @ vue-router.js?v=9eda144c:50
+triggerError @ vue-router.js?v=9eda144c:2617
+（匿名） @ vue-router.js?v=9eda144c:2400
+Promise.catch（异步）
+pushWithRedirect @ vue-router.js?v=9eda144c:2391
+push @ vue-router.js?v=9eda144c:2327
+handleMenuItemClick @ chunk-IM6ZORWR.js?v=9eda144c:35293
+handleClick @ chunk-IM6ZORWR.js?v=9eda144c:35539
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+callWithAsyncErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2514
+invoker @ chunk-KJDIXYYC.js?v=9eda144c:11573
+显示另外 10 个框架
+收起
+vue-router.js?v=9eda144c:2619 SyntaxError: The requested module '/node_modules/.vite/deps/@element-plus_icons-vue.js?v=9eda144c' does not provide an export named 'BarcodeScanner' (at StockTakingExecution.vue:441:3)
+triggerError @ vue-router.js?v=9eda144c:2619
+（匿名） @ vue-router.js?v=9eda144c:2400
+Promise.catch（异步）
+pushWithRedirect @ vue-router.js?v=9eda144c:2391
+push @ vue-router.js?v=9eda144c:2327
+handleMenuItemClick @ chunk-IM6ZORWR.js?v=9eda144c:35293
+handleClick @ chunk-IM6ZORWR.js?v=9eda144c:35539
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+callWithAsyncErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2514
+invoker @ chunk-KJDIXYYC.js?v=9eda144c:11573
+显示另外 9 个框架
+收起
+StockTakingExecution.vue:441 Uncaught (in promise) SyntaxError: The requested module '/node_modules/.vite/deps/@element-plus_icons-vue.js?v=9eda144c' does not provide an export named 'BarcodeScanner' (at StockTakingExecution.vue:441:3)
+Promise.then（异步）
+handleMenuItemClick @ chunk-IM6ZORWR.js?v=9eda144c:35293
+handleClick @ chunk-IM6ZORWR.js?v=9eda144c:35539
+callWithErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2507
+callWithAsyncErrorHandling @ chunk-KJDIXYYC.js?v=9eda144c:2514
+invoker @ chunk-KJDIXYYC.js?v=9eda144c:11573
+显示另外 5 个框架
+收起

@@ -1,0 +1,20 @@
+[plugin:vite:vue] Invalid end tag.
+D:/Warehouse management system/frontend/src/views/inbound/InboundReceive.vue:316:19
+314|                      <el-option label="航空" value="air" />
+315|                      <el-option label="自提" value="pickup" />
+316|                    </select>
+   |                     ^
+317|                  </el-form-item>
+318|                </el-col>
+    at createCompilerError (D:\Warehouse management system\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1364:17)
+    at emitError (D:\Warehouse management system\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2956:5)
+    at Object.onclosetag (D:\Warehouse management system\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2325:9)
+    at Tokenizer.stateInClosingTagName (D:\Warehouse management system\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:785:16)
+    at Tokenizer.parse (D:\Warehouse management system\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1143:16)
+    at Object.baseParse (D:\Warehouse management system\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:2995:13)
+    at Object.parse (D:\Warehouse management system\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:907:23)
+    at Object.parse$1 [as parse] (D:\Warehouse management system\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1801:24)
+    at createDescriptor (file:///D:/Warehouse%20management%20system/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:74:43)
+    at transformMain (file:///D:/Warehouse%20management%20system/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:2319:34
+Click outside, press Esc key, or fix the code to dismiss.
+You can also disable this overlay by setting server.hmr.overlay to false in vite.config.ts.

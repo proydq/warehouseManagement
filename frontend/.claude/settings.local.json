@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(mysql:*)",
+      "Bash(sc query:*)",
+      "Bash(net start:*)",
+      "Bash(mvn clean:*)",
+      "Bash(java:*)",
+      "Bash(where java)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
